@@ -1,0 +1,5 @@
+- insert:
+    - id: skill-manager
+      name: '@duma520/dsh-skill-manager'
+      config:
+        enabled: true
